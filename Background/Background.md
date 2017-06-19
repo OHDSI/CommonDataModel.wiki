@@ -1,4 +1,4 @@
-# 1 Background
+# Background
 
 <br>[1.1 The Role of the Common Data Model](TheRoleoftheCommonDataModel.md)
 <br>[1.2 Design Principles](DesignPrinciples.md)
