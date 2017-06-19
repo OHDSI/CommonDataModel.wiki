@@ -1,5 +1,3 @@
-# Data Model Conventions 
-
 There are a number of implicit and explicit conventions that have been adopted in the CDM. Developers of methods that run methods against the CDM need to understand these conventions.
 
 ## General conventions of data tables
