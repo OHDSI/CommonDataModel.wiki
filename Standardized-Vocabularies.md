@@ -27,4 +27,4 @@ The advantage of this approach lies in the preservation of codes and relationshi
 
 Below is an entity-relationship diagram highlighting the tables within the Vocabulary portion of the OMOP Common Data Model:
 
-![](wiki/vocabulary_tables.png)  
+![vocabulary_tables](http://www.ohdsi.org/web/wiki/lib/exe/detail.php?id=documentation%3Acdm%3Astandardized_vocabularies&media=documentation:cdm:vocabulary_tables.png)  
