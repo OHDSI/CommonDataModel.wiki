@@ -1,5 +1,3 @@
-# Background
-
 <br>[The Role of the Common Data Model](TheRoleoftheCommonDataModel.md)
 <br>[Design Principles](DesignPrinciples.md)
 <br>[Data Model Conventions](DataModelConventions.md)
