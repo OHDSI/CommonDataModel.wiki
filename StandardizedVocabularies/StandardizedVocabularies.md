@@ -1,17 +1,7 @@
-*OMOP Common Data Model v5.1 Specifications*
-<br>*Authors: Christian Reich, Patrick Ryan, Rimma Belenkaya, Karthik Natarajan, Clair Blacketer*
-<br>***Release date needed***
-
-[Back to Table of Contents](https://github.com/OHDSI/CommonDataModel/blob/master/Documentation/TableofContents.md)
-
----
-
-# 3 Standardized Vocabularies
-
-<br>[3.1 CONCEPT](CONCEPT.md)
-<br>[3.2 VOCABULARY](VOCABULARY.md)
-<br>[3.3 DOMAIN](DOMAIN.md)
-<br>[3.4 CONCEPT_CLASS](CONCEPT_CLASS.md)
+<br>[CONCEPT](wiki/CONCEPT)
+<br>[VOCABULARY](wiki/VOCABULARY)
+<br>[DOMAIN](wiki/DOMAIN)
+<br>[CONCEPT_CLASS](wiki/CONCEPT_CLASS)
 <br>3.5 CONCEPT_RELATIONSHIP
 <br>3.6 RELATIONSHIP
 <br>3.7 CONCEPT_SYNONYM
@@ -37,4 +27,4 @@ The advantage of this approach lies in the preservation of codes and relationshi
 
 Below is an entity-relationship diagram highlighting the tables within the Vocabulary portion of the OMOP Common Data Model:
 
-![](images/vocabulary_tables.png)  
+![](wiki/vocabulary_tables.png)  
