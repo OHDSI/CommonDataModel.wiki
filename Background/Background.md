@@ -1,7 +1,3 @@
-[Back to Table of Contents](https://github.com/OHDSI/CommonDataModel/blob/master/Documentation/TableofContents.md)
-
----
-
 # 1 Background
 
 <br>[1.1 The Role of the Common Data Model](TheRoleoftheCommonDataModel.md)
