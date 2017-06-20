@@ -21,7 +21,7 @@ Field|Required|Type|Description
 |ethnicity_source_value|No|varchar(50)|The source code for the ethnicity of the person as it appears in the source data. The person ethnicity is mapped to a standard ethnicity concept in the Standardized Vocabularies and the original code is, stored here for reference.|
 |ethnicity_source_concept_id|No|Integer|A foreign key to the ethnicity concept that refers to the code used in the source.|
 
-## Conventions 
+### Conventions 
 
   * All tables representing patient-related Domains have a foreign-key reference to the person_id field in the PERSON table.
   * Each person record has associated demographic attributes which are assumed to be constant for the patient throughout the course of their periods of observation. For example, the location or gender is expected to have a unique value per person, even though in life these data may change over time. 
