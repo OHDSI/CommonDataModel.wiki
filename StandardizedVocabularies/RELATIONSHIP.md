@@ -9,7 +9,7 @@ The RELATIONSHIP table provides a reference list of all types of relationships t
 |reverse_relationship_id|Yes|varchar(20)|The identifier for the relationship used to define the reverse relationship between two concepts.|
 |relationship_concept_id|Yes|integer|A foreign key that refers to an identifier in the CONCEPT table for the unique relationship concept.|
 
-## Conventions
+### Conventions
 
   * There is one record for each Relationship.
   * Relationships are classified as hierarchical (parent-child) or non-hierarchical (lateral)
