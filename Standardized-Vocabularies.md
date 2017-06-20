@@ -1,15 +1,15 @@
-<br>[CONCEPT](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT)
-<br>[VOCABULARY](https://github.com/OHDSI/CommonDataModel/wiki/VOCABULARY)
-<br>[DOMAIN](https://github.com/OHDSI/CommonDataModel/wiki/DOMAIN)
-<br>[CONCEPT_CLASS](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_CLASS)
-<br>[CONCEPT_RELATIONSHIP](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_RELATIONSHIP)
-<br>[RELATIONSHIP](https://github.com/OHDSI/CommonDataModel/wiki/RELATIONSHIP)
-<br>[CONCEPT_SYNONYM](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_SYNONYM)
-<br>[CONCEPT_ANCESTOR](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_ANCESTOR)
-<br>[SOURCE_TO_CONCEPT_MAP](https://github.com/OHDSI/CommonDataModel/wiki/SOURCE_TO_CONCEPT_MAP)
-<br>[DRUG_STRENGTH](https://github.com/OHDSI/CommonDataModel/wiki/DRUG_STRENGTH)
-<br>[COHORT_DEFINITION](https://github.com/OHDSI/CommonDataModel/wiki/COHORT_DEFINITION)
-<br>[ATTRIBUTE_DEFINITION](https://github.com/OHDSI/CommonDataModel/wiki/ATTRIBUTE_DEFINITION)
+[CONCEPT](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT)  
+[VOCABULARY](https://github.com/OHDSI/CommonDataModel/wiki/VOCABULARY)  
+[DOMAIN](https://github.com/OHDSI/CommonDataModel/wiki/DOMAIN)  
+[CONCEPT_CLASS](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_CLASS)  
+[CONCEPT_RELATIONSHIP](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_RELATIONSHIP)  
+[RELATIONSHIP](https://github.com/OHDSI/CommonDataModel/wiki/RELATIONSHIP)  
+[CONCEPT_SYNONYM](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_SYNONYM)  
+[CONCEPT_ANCESTOR](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT_ANCESTOR)  
+[SOURCE_TO_CONCEPT_MAP](https://github.com/OHDSI/CommonDataModel/wiki/SOURCE_TO_CONCEPT_MAP)  
+[DRUG_STRENGTH](https://github.com/OHDSI/CommonDataModel/wiki/DRUG_STRENGTH)  
+[COHORT_DEFINITION](https://github.com/OHDSI/CommonDataModel/wiki/COHORT_DEFINITION)  
+[ATTRIBUTE_DEFINITION](https://github.com/OHDSI/CommonDataModel/wiki/ATTRIBUTE_DEFINITION)  
 
 These tables contain detailed information about the Concepts used in all of the CDM fact tables. The content of the Standardized Vocabularies tables is not generated anew by each CDM implementation. Instead, it is maintained centrally as a service to the community.
 
@@ -27,4 +27,4 @@ The advantage of this approach lies in the preservation of codes and relationshi
 
 Below is an entity-relationship diagram highlighting the tables within the Vocabulary portion of the OMOP Common Data Model:
 
-![](http://www.ohdsi.org/web/wiki/lib/exe/fetch.php?cache=&w=900&h=714&tok=3c9ce1&media=documentation:cdm:vocabulary_tables.png)  
+[Vocabulary entity-relationship diagram](http://www.ohdsi.org/web/wiki/lib/exe/fetch.php?cache=&w=900&h=714&tok=3c9ce1&media=documentation:cdm:vocabulary_tables.png)  
