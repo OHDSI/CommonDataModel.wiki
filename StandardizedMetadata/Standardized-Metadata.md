@@ -4,6 +4,4 @@ All metadata about the data should be derived from the data themselves. However,
   
 Below provides an entity-relationship diagram highlighting the tables within the Standardized Metadata portion of the OMOP Common Data Model:
 
-![Metadata entity-relationship diagram](http://www.ohdsi.org/web/wiki/lib/exe/fetch.php?w=200&tok=f95343&media=documentation:cdm:standard_meta_data.png)
-
-
+![Metadata entity-relationship diagram](http://www.ohdsi.org/web/wiki/lib/exe/detail.php?id=documentation%3Acdm%3Astandardized_meta-data&media=documentation:cdm:standard_meta_data.png)
