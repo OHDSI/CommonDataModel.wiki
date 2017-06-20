@@ -29,8 +29,8 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 <br>[COHORT_DEFINITION](wiki/COHORT_DEFINITION)
 <br>[ATTRIBUTE_DEFINITION](wiki/ATTRIBUTE_DEFINITION)
 <br>
-<br>**Standardized Metadata**
-<br>CDM_SOURCE
+<br>**[Standardized Metadata](wiki/Standardized-Metadata)**
+<br>[CDM_SOURCE](wiki/CDM_SOURCE)
 <br>
 <br>**Standardized Clinical Data Tables**
 <br>PERSON
