@@ -1,14 +1,3 @@
-*OMOP Common Data Model v5.1 Specifications*
-<br>*Authors: Christian Reich, Patrick Ryan, Rimma Belenkaya, Karthik Natarajan, Clair Blacketer*
-<br>***Release date needed***
-
-[Back to Table of Contents](https://github.com/OHDSI/CommonDataModel/blob/master/Documentation/TableofContents.md)
-<br>[Back to Standardized Vocabularies](StandardizedVocabularies.md)
-
----
-
-# 3.2 VOCABULARY
-
 The VOCABULARY table includes a list of the Vocabularies collected from various sources or created de novo by the OMOP community. This reference table is populated with a single record for each Vocabulary source and includes a descriptive name and other associated attributes for the Vocabulary.
 
 Field|Required|Type|Description
