@@ -6,7 +6,7 @@ Field|Required|Type|Description
 |domain_name|Yes|varchar(255)|The name describing the Domain, e.g. "Condition", "Procedure", "Measurement" etc.|
 |domain_concept_id|Yes|integer|A foreign key that refers to an identifier in the [CONCEPT](https://github.com/OHDSI/CommonDataModel/wiki/CONCEPT) table for the unique Domain Concept the Domain record belongs to.|
 
-## Conventions
+### Conventions
 
   * There is one record for each Domain. The domains are defined by the tables and fields in the OMOP CDM that can contain Concepts describing all the various aspects of the healthcare experience of a patient. 
   * The domain_id field contains an alphanumerical identifier, that can also be used as the abbreviation of the Domain.
