@@ -1,6 +1,6 @@
-<br>[The Role of the Common Data Model](https://github.com/OHDSI/CommonDataModel/wiki/The-Role-of-the-Common-Data-Model)  
-<br>[Design Principles](https://github.com/OHDSI/CommonDataModel/wiki/Design-Principles)  
-<br>[Data Model Conventions](https://github.com/OHDSI/CommonDataModel/wiki/Data-Model-Conventions)  
+[The Role of the Common Data Model](https://github.com/OHDSI/CommonDataModel/wiki/The-Role-of-the-Common-Data-Model)  
+[Design Principles](https://github.com/OHDSI/CommonDataModel/wiki/Design-Principles)  
+[Data Model Conventions](https://github.com/OHDSI/CommonDataModel/wiki/Data-Model-Conventions)  
 
 The Observational Medical Outcomes Partnership (OMOP) was a public-private partnership established to inform the appropriate use of observational healthcare databases for studying the effects of medical products. Over the course of the 5-year project and through its community of researchers from industry, government, and academia, OMOP successfully achieved its aims to:
 
