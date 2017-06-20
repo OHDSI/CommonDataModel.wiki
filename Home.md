@@ -32,8 +32,8 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 <br>**[Standardized Metadata](wiki/Standardized-Metadata)**
 <br>[CDM_SOURCE](wiki/CDM_SOURCE)
 <br>
-<br>**Standardized Clinical Data Tables**
-<br>PERSON
+<br>**[Standardized Clinical Data Tables]()**
+<br>[PERSON]
 <br>OBSERVATION_PERIOD
 <br>SPECIMEN
 <br>DEATH
