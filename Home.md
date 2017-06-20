@@ -32,20 +32,20 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 <br>**[Standardized Metadata](wiki/Standardized-Metadata)**
 <br>[CDM_SOURCE](wiki/CDM_SOURCE)
 <br>
-<br>**[Standardized Clinical Data Tables]()**
-<br>[PERSON]
-<br>OBSERVATION_PERIOD
-<br>SPECIMEN
-<br>DEATH
-<br>VISIT_OCCURRENCE
-<br>PROCEDURE_OCCURRENCE
-<br>DRUG_EXPOSURE
-<br>DEVICE_EXPOSURE
-<br>CONDITION_OCCURRENCE
-<br>MEASUREMENT
-<br>NOTE
-<br>OBSERVATION
-<br>FACT_RELATIONSHIP
+<br>**[Standardized Clinical Data Tables](Standardized-Clinical-Data-Tables)**
+<br>[PERSON](wiki/PERSON)
+<br>[OBSERVATION_PERIOD](wiki/OBSERVATION_PERIOD)
+<br>[SPECIMEN](wiki/SPECIMEN)
+<br>[DEATH](wiki/DEATH)
+<br>[VISIT_OCCURRENCE](wiki/VISIT_OCCURRENCE)
+<br>[PROCEDURE_OCCURRENCE](wiki/PROCEDURE_OCCURRENCE)
+<br>[DRUG_EXPOSURE](wiki/DRUG_EXPOSURE)
+<br>[DEVICE_EXPOSURE](wiki/DEVICE_EXPOSURE)
+<br>[CONDITION_OCCURRENCE](wiki/CONDITION_OCCURRENCE)
+<br>[MEASUREMENT](wiki/MEASUREMENT)
+<br>[NOTE](wiki/NOTE)
+<br>[OBSERVATION](wiki/OBSERVATION)
+<br>[FACT_RELATIONSHIP](wiki/FACT_RELATIONSHIP)
 <br>
 <br>**Standardized Health System Data Tables**
 <br>LOCATION
