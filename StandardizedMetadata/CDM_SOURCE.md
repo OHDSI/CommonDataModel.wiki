@@ -13,7 +13,7 @@ Field|Required|Type|Description
 |cdm_version|No|varchar(10)|The version of CDM used|
 |vocabulary_version|No|varchar(20)|The version of the vocabulary used|
 
-## Conventions 
+### Conventions 
 
   * If a source database is derived from multiple data feeds, the integration of those disparate sources is expected to be documented in the ETL specifications. The source information on each of the databases can be represented as separate records in the CDM_SOURCE table. 
   * Currently, there is no mechanism to link individual records in the CDM tables to their source record in the CDM_SOURCE table.
