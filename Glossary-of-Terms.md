@@ -1,8 +1,4 @@
-[Back to Table of Contents](TableofContents.md)
-
----
-
-# 2 Glossary of Terms
+Glossary of Terms
 
 Term|Abbr.|Description|
 ----|-----|------------
