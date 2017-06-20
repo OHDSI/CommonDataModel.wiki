@@ -1,7 +1,7 @@
 The RELATIONSHIP table provides a reference list of all types of relationships that can be used to associate any two concepts in the CONCEPT_RELATIONSHP table. 
 
 |Field|Required|Type|Description|
-:---|:----|:----|:----
+:-----------------------|:--------|:-----|:-----------------------------------------------------
 |relationship_id|Yes|varchar(20)| The type of relationship captured by the relationship record.|
 |relationship_name|Yes|varchar(255)| The text that describes the relationship type.|
 |is_hierarchical|Yes|varchar(1)|Defines whether a relationship defines concepts into classes or hierarchies. Values are 1 for hierarchical relationship or 0 if not.|
@@ -23,7 +23,7 @@ The RELATIONSHIP table provides a reference list of all types of relationships t
   * In past versions of the RELATIONSHIP table, the relationship_id used to be a numerical value. A conversion table between these old and new IDs is given below:
 
 Previous Relationship_id|Version 5 Relationship_id
-:----|:----
+:-----------------------|:-----------------------------------
 |1|LOINC replaced by|
 |2|Has precise ing|
 |3|Has tradename|
