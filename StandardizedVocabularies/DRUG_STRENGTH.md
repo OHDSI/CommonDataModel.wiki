@@ -14,7 +14,7 @@ Field|Required|Type|Description
 |valid_end_date|Yes|date|The date when the concept became invalid because it was deleted or superseded (updated) by a new Concept. The default value is 31-Dec-2099.|
 |invalid_reason|No|varchar(1)|Reason the concept was invalidated. Possible values are 'D' (deleted), 'U' (replaced with an update) or NULL when valid_end_date has the default value.|
 
-## Conventions
+### Conventions
 
   * The DRUG_STRENGTH table contains information for each active (non-deprecated) standard drug concept.
   * A drug which contains multiple active Ingredients will result in multiple DRUG_STRENGTH records, one for each active ingredient.
