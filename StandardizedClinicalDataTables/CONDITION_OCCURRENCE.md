@@ -4,7 +4,7 @@ Conditions are records of a Person suggesting the presence of a disease or medic
   * EHRs may capture Person Conditions in the form of diagnosis codes or symptoms.
 
 Field|Required|Type|Description
-:--------------------------------|:--------|:-----|:------------------------------------------------------------
+:--------------------------------|:--------|:------------|:------------------------------------------------------------
 | condition_occurrence_id        | Yes       | integer      | A unique identifier for each Condition Occurrence event.                                                                                                                                                         |
 | person_id                      | Yes       | integer      | A foreign key identifier to the Person who is experiencing the condition. The demographic details of that Person are stored in the PERSON table.                                                                 |
 | condition_concept_id           | Yes       | integer      | A foreign key that refers to a Standard Condition Concept identifier in the Standardized Vocabularies.                                                                                                           |
