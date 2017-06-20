@@ -47,18 +47,18 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 <br>[OBSERVATION](wiki/OBSERVATION)
 <br>[FACT_RELATIONSHIP](wiki/FACT_RELATIONSHIP)
 <br>
-<br>**Standardized Health System Data Tables**
-<br>LOCATION
-<br>CARE_SITE
-<br>PROVIDER
+<br>**[Standardized Health System Data Tables](wiki/Standardized-Health-System-Data-Tables)**
+<br>[LOCATION](wiki/LOCATION)
+<br>[CARE_SITE](wiki/CARE_SITE)
+<br>[PROVIDER](wiki/PROVIDER)
 <br>
-<br>**Standardized Health Economics Data Tables**
-<br>PAYER_PLAN_PERIOD
-<br>COST
+<br>**[Standardized Health Economics Data Tables](wiki/Standardized-Health-Economics-Data-Tables)**
+<br>[PAYER_PLAN_PERIOD](wiki/PAYER_PLAN_PERIOD)
+<br>[COST](wiki/COST)
 <br>
-<br>**Standardized Derived Elements**
-<br>COHORT
-<br>COHORT_ATTRIBUTE
-<br>DRUG_ERA
-<br>DOSE_ERA
-<br>CONDITION_ERA
+<br>**[Standardized Derived Elements](wiki/Standardized-Derived-Elements)**
+<br>[COHORT](wiki/COHORT)
+<br>[COHORT_ATTRIBUTE](wiki/COHORT_ATTRIBUTE)
+<br>[DRUG_ERA](wiki/DRUG_ERA)
+<br>[DOSE_ERA](wiki/DOSE_ERA)
+<br>[CONDITION_ERA](wiki/CONDITION_ERA)
