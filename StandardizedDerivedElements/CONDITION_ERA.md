@@ -5,7 +5,7 @@ Similar to Drug Eras, Condition Eras are chronological periods of Condition Occu
 For example, consider a Person who visits her Primary Care Physician (PCP) and who is referred to a specialist. At a later time, the Person visits the specialist, who confirms the PCP’s original diagnosis and provides the appropriate treatment to resolve the condition. These two independent doctor visits should be aggregated into one Condition Era.
 
 Field|Required|Type|Description
-:----|:----|:-----|:-----
+:----------------------------|:--------|:------------|:----------------------------------
 |condition_era_id|Yes|integer|A unique identifier for each Condition Era.|
 |person_id|Yes|integer|A foreign key identifier to the Person who is experiencing the Condition during the Condition Era. The demographic details of that Person are stored in the PERSON table.|
 |condition_concept_id|Yes|integer|A foreign key that refers to a standard Condition Concept identifier in the Standardized Vocabularies.|

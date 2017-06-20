@@ -1,7 +1,7 @@
 The PROVIDER table contains a list of uniquely identified healthcare providers. These are individuals providing hands-on healthcare to patients, such as physicians, nurses, midwives, physical therapists etc.
 
 Field|Required|Type|Description
-:----|:----|:-----|:-----
+:-------------------------|:--------|:------------|:-------------------------------------
 |provider_id|Yes|integer|A unique identifier for each Provider.|
 |provider_name|No|varchar(50)|A description of the Provider.|
 |npi|No|varchar(20)|The National Provider Identifier (NPI) of the provider.|

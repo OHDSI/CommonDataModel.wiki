@@ -8,7 +8,7 @@ Drug Exposure is inferred from clinical events associated with orders, prescript
   * Drugs administered as part of a Procedure, such as chemotherapy or vaccines.
 
 Field|Required|Type|Description
-:---------------------------|:--------|:------------|:------------------------------------------------
+:------------------------------|:--------|:------------|:------------------------------------------------
 |drug_exposure_id|Yes|integer|A system-generated unique identifier for each Drug utilization event.|
 |person_id|Yes|integer|A foreign key identifier to the person who is subjected to the Drug. The demographic details of that person are stored in the person table.|
 |drug_concept_id|Yes|integer|A foreign key that refers to a Standard Concept identifier in the Standardized Vocabularies for the Drug concept.|

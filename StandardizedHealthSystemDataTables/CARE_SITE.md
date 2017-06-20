@@ -1,7 +1,7 @@
 The CARE_SITE table contains a list of uniquely identified institutional (physical or organizational) units where healthcare delivery is practiced (offices, wards, hospitals, clinics, etc.).
 
 Field|Required|Type|Description
-:----|:----|:-----|:-----
+:--------------------------------|:--------|:------------|:------------------------
 |care_site_id|Yes|integer|A unique identifier for each Care Site.|
 |care_site_name|No|varchar(255)|The verbatim description or name of the Care Site as in data source|
 |place_of_service_concept_id|No|integer|A foreign key that refers to a Place of Service Concept ID in the Standardized Vocabularies.|

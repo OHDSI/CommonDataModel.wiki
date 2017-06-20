@@ -1,7 +1,7 @@
 The LOCATION table represents a generic way to capture physical location or address information of Persons and Care Sites.
 
 Field|Required|Type|Description
-:----|:----|:-----|:-----
+:----------------------|:--------|:------------|:--------------------------------------------
 |location_id|Yes|integer|A unique identifier for each geographic location.|
 |address_1|No|varchar(50)|The address field 1, typically used for the street address, as it appears in the source data.|
 |address_2|No|varchar(50)|The address field 2, typically used for additional detail such as buildings, suites, floors, as it appears in the source data.|
