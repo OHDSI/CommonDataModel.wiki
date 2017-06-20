@@ -1,4 +1,4 @@
-[CDM_SOURCE](wiki/CDM_SOURCE)
+[CDM_SOURCE](CDM_SOURCE)
 
 All metadata about the data should be derived from the data themselves. However, the folowing contains a few key pieces of information that are convenient especially for software applications utilizing the CDM data.  
   
