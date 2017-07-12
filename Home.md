@@ -1,4 +1,4 @@
-***OMOP Common Data Model v5.1.0 Specifications***
+***OMOP Common Data Model v5.1.1 Specifications***
 <br>*Authors: Christian Reich, Patrick Ryan, Rimma Belenkaya, Karthik Natarajan, Clair Blacketer*
 <br>*21 June 2017*
 
