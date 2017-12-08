@@ -8,12 +8,12 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 # Table of Contents 
 
 **[License](wiki/License)**
-<br>**[Frequently Asked Questions](wiki/FAQs)**
 <br>
 <br>**[Background](wiki/Background)**
 <br>  [The Role of the Common Data Model](wiki/The-Role-of-the-Common-Data-Model)
 <br>  [Design Principles](wiki/Design-Principles)
 <br>  [Data Model Conventions](wiki/Data-Model-Conventions)
+<br>  [Frequently Asked Questions](wiki/FAQs)
 <br>
 <br>**[Glossary of Terms](wiki/Glossary-of-Terms)**
 <br>
