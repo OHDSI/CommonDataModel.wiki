@@ -1,12 +1,12 @@
 **[Home](https://github.com/OHDSI/CommonDataModel/wiki)**
 
 **[License](https://github.com/OHDSI/CommonDataModel/wiki/License)**
-<br>**[FAQs](https://github.com/OHDSI/CommonDataModel/wiki/Frequently-Asked-Questions)**
 
 **[Background](https://github.com/OHDSI/CommonDataModel/wiki/Background)**
 * [The Role of the Common Data Model](https://github.com/OHDSI/CommonDataModel/wiki/The-Role-of-the-Common-Data-Model)
 * [Design Principles](https://github.com/OHDSI/CommonDataModel/wiki/Design-Principles)
 * [Data Model Conventions](https://github.com/OHDSI/CommonDataModel/wiki/Data-Model-Conventions) 
+* [Frequently Asked Questions](https://github.com/OHDSI/CommonDataModel/wiki/Frequently-Asked-Questions)
  
 **[Glossary of Terms](https://github.com/OHDSI/CommonDataModel/wiki/Glossary-of-Terms)**  
 
