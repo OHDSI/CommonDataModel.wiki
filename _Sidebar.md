@@ -2,6 +2,8 @@
 
 **[License](https://github.com/OHDSI/CommonDataModel/wiki/License)**
 
+**[FAQs](https://github.com/OHDSI/CommonDataModel/wiki/Frequently-Asked-Questions)**
+
 **[Background](https://github.com/OHDSI/CommonDataModel/wiki/Background)**
 * [The Role of the Common Data Model](https://github.com/OHDSI/CommonDataModel/wiki/The-Role-of-the-Common-Data-Model)
 * [Design Principles](https://github.com/OHDSI/CommonDataModel/wiki/Design-Principles)
