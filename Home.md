@@ -8,7 +8,6 @@ Welcome to the Common Data Model wiki! This wiki houses all of the documentation
 # Table of Contents 
 
 **[License](wiki/License)**
-<br>
 <br>**[Frequently Asked Questions](wiki/FAQs)**
 <br>
 <br>**[Background](wiki/Background)**
