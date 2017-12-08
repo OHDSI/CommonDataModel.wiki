@@ -1,1 +1,1 @@
-These are where FAQs will go
+This is where FAQs will go
