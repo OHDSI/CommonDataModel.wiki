@@ -133,7 +133,7 @@ Yes – the ATLAS tool allows you to specify a persistence window between drug e
 
 **25. Can the current tools identify medication use during pregnancy?**
 
-Yes, you can identify pregnancy markers from various clinical domains, including conditions and procedures, for example ‘live birth’, and then define temporal logic to look for drug exposure records in some interval prior to the pregnancy end.  In addition, members of the community have built an advanced logic to define pregnancy episodes with all pregnancy outcomes represented, which can be useful for this type of research.  
+Yes, you can identify pregnancy markers from various clinical domains, including conditions and procedures, for example ‘live birth’, and then define temporal logic to look for drug exposure records in some interval prior to the pregnancy end.  In addition, members of the community have built an advanced logic to define pregnancy episodes with all pregnancy outcomes represented, which can be useful for this type of research.
 
 **26. Do the current tools execute against the mapped values or source values?
 
