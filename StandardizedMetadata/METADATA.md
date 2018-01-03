@@ -9,7 +9,3 @@ Field					|Required	|Type	|Description
 |value_as_concept_id		|No			|integer		|A foreign key to a metadata value stored as a Concept ID.|
 |metadata date				|No			|date			|The date associated with the metadata|
 |metadata_datetime			|No			|datetime		|The date and time associated with the metadata|
-
-### Conventions 
-
-  * 
