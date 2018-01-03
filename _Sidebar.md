@@ -26,6 +26,7 @@
 
 **[Standardized Metadata](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Metadata)**
 * [CDM_SOURCE](https://github.com/OHDSI/CommonDataModel/wiki/CDM_SOURCE)  
+* [METADATA](https://github.com/OHDSI/CommonDataModel/wiki/METADATA)  
 
 **[Standardized Clinical Data Tables](https://github.com/OHDSI/CommonDataModel/wiki/Standardized-Clinical-Data-Tables)**
 * [PERSON](https://github.com/OHDSI/CommonDataModel/wiki/PERSON)
@@ -33,6 +34,7 @@
 * [SPECIMEN](https://github.com/OHDSI/CommonDataModel/wiki/SPECIMEN)
 * [DEATH](https://github.com/OHDSI/CommonDataModel/wiki/DEATH)
 * [VISIT_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_OCCURRENCE)
+* [VISIT_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/VISIT_DETAIL)
 * [PROCEDURE_OCCURRENCE](https://github.com/OHDSI/CommonDataModel/wiki/PROCEDURE_OCCURRENCE)
 * [DRUG_EXPOSURE](https://github.com/OHDSI/CommonDataModel/wiki/DRUG_EXPOSURE)
 * [DEVICE_EXPOSURE](https://github.com/OHDSI/CommonDataModel/wiki/DEVICE_EXPOSURE)
