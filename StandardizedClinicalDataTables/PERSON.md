@@ -1,32 +1,29 @@
-The Person Domain contains records that uniquely identify each patient in the source data who is time at-risk to have clinical observations recorded within the source systems. 
-
-Field|Required|Type|Description
-:---------------------------|:--------|:------------|:-----------------------------------------------
-|person_id|Yes|integer|A unique identifier for each person.|
-|gender_concept_id|Yes|integer|A foreign key that refers to an identifier in the CONCEPT table for the unique gender of the person.|
-|year_of_birth |Yes|integer|The year of birth of the person. For data sources with date of birth, the year is extracted. For data sources where the year of birth is not available, the approximate year of birth is derived based on any age group categorization available.|
-|month_of_birth|No|integer|The month of birth of the person. For data sources that provide the precise date of birth, the month is extracted and stored in this field.|
-|day_of_birth|No|integer|The day of the month of birth of the person. For data sources that provide the precise date of birth, the day is extracted and stored in this field.|
-|birth_datetime|No|datetime|The date and time of birth of the person.|
-|race_concept_id|Yes|integer|A foreign key that refers to an identifier in the CONCEPT table for the unique race of the person.|
-|ethnicity_concept_id|Yes|integer|A foreign key that refers to the standard concept identifier in the Standardized Vocabularies for the ethnicity of the person.|
-|location_id|No|integer|A foreign key to the place of residency for the person in the location table, where the detailed address information is stored.|
-|provider_id|No|integer|A foreign key to the primary care provider the person is seeing in the provider table.|
-|care_site_id|No|integer|A foreign key to the site of primary care in the care_site table, where the details of the care site are stored.|
-|person_source_value|No|varchar(50)|An (encrypted) key derived from the person identifier in the source data. This is necessary when a use case requires a link back to the person data at the source dataset.|
-|gender_source_value|No|varchar(50)|The source code for the gender of the person as it appears in the source data. The person’s gender is mapped to a standard gender concept in the Standardized Vocabularies; the original value is stored here for reference.|
-|gender_source_concept_id|No|Integer|A foreign key to the gender concept that refers to the code used in the source.|
-|race_source_value|No|varchar(50)|The source code for the race of the person as it appears in the source data. The person race is mapped to a standard race concept in the Standardized Vocabularies and the original value is stored here for reference.|
-|race_source_concept_id|No|Integer|A foreign key to the race concept that refers to the code used in the source.|
-|ethnicity_source_value|No|varchar(50)|The source code for the ethnicity of the person as it appears in the source data. The person ethnicity is mapped to a standard ethnicity concept in the Standardized Vocabularies and the original code is, stored here for reference.|
-|ethnicity_source_concept_id|No|Integer|A foreign key to the ethnicity concept that refers to the code used in the source.|
-
-### Conventions 
-
-  * All tables representing patient-related Domains have a foreign-key reference to the person_id field in the PERSON table.
-  * Each person record has associated demographic attributes which are assumed to be constant for the patient throughout the course of their periods of observation. For example, the location or gender is expected to have a unique value per person, even though in life these data may change over time. 
-  * Valid Gender, Race and Ethnicity Concepts each belong to their own Domain.
-  * Ethnicity in the OMOP CDM follows the OMB Standards for Data on Race and Ethnicity: Only distinctions between Hispanics and Non-Hispanics are made. 
-  * Additional information is stored through references to other tables, such as the home address (location_id) or the primary care provider.
-  * The Provider refers to the primary care provider (General Practitioner).
-  * The Care Site refers to where the Provider typically provides the primary care.
+Test No. | Title | Expected result |         Actual result          | Status  
+  -- | -- | -- | -- | -- |
+  1|Source data record from DB_BestPractice_1_8_PATIENTS (Patient_UUID='a122as') after ETL, will have PERSON (person_source_value='a122as') |person_source_value='a122as'|||
+  2|Source data record from DB_BestPractice_1_8_PATIENTS (Patient_UUID='tee433') after ETL, will have PERSON (person_source_value='tee433') |person_source_value='tee433'|||
+  3|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (Patient_UUID='2kee-wdw1') after ETL, will have PERSON (person_source_value='2kee-wdw1') |person_source_value='2kee-wdw1'|||
+  4|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (Patient_UUID='12efe-2') after ETL, will have PERSON (person_source_value='12efe-2') |person_source_value='12efe-2'|||
+  5|Source data record from DB_BestPractice_1_8_PATIENTS (yob='1995', DOB='1995-05-21 00:00:00') after ETL, will have PERSON (day_of_birth = 21, month_of_birth = 5, dob = '1995-05-21 00:00:00', year_of_birth='1995' ) |day_of_birth = 21, month_of_birth = 5, dob = '1995-05-21 00:00:00', year_of_birth='1995'|||
+  6|Source data record from DB_BestPractice_1_8_PATIENTS (yob='1965', DOB='1965-10-15 05:10:32') after ETL, will have PERSON (day_of_birth = 15, month_of_birth = 10, dob = '1965-10-15 05:10:32', year_of_birth='1965') |day_of_birth = 15, month_of_birth = 10, dob = '1965-10-15 05:10:32', year_of_birth='1965'|||
+  7|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (DOB='1992-05-21 00:00:00') after ETL, will have PERSON (day_of_birth = 21, month_of_birth = 5, year_of_birth = '1992', dob = '1992-05-21 00:00:00') |day_of_birth = 21, month_of_birth = 5, year_of_birth = '1992', dob = '1992-05-21 00:00:00'|||
+  8|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (DOB='1958-10-15 05:10:32' ) after ETL, will have PERSON (day_of_birth = 15, month_of_birth = 10, year_of_birth = '1958', dob = '1958-10-15 05:10:32') |day_of_birth = 15, month_of_birth = 10, year_of_birth = '1958', dob = '1958-10-15 05:10:32'|||
+  9|Source data record from DB_BestPractice_1_8_PATIENTS (ETHNICTY = '2' ) after ETL, will have PERSON (race_concept_id = 0) |race_concept_id= 0|||
+  10|Source data record from DB_BestPractice_1_8_PATIENTS (ETHNICTY = '4' ) after ETL, will have PERSON (race_concept_id = 0) |race_concept_id= 0|||
+  11|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (Country_Of_Birth = 'Austraila') after ETL, will have PERSON (race_concept_id = 0) |race_concept_id = 0|||
+  12|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (Country_Of_Birth = '', ATSI = '2') after ETL, will have PERSON (race_concept_id = 0) |race_concept_id = 0|||
+  13|Source data record from DB_BestPractice_1_8_PATIENTS (ETHNICTY = '2' ) after ETL, will have PERSON (ethnicity_concept_id = 2000000011) |ethnicity_concept_id = 2000000011|||
+  14|Source data record from DB_BestPractice_1_8_PATIENTS (ETHNICTY = '4' ) after ETL, will have PERSON (ethnicity_concept_id = 2000000013) |ethnicity_concept_id = 2000000013|||
+  15|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (ATSI= '2' ) after ETL, will have PERSON (ethnicity_concept_id = 2000000011) |ethnicity_concept_id = 2000000011|||
+  16|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (ATSI='4') after ETL, will have PERSON (ethnicity_concept_id = 2000000013) |ethnicity_concept_id = 2000000011|||
+  17|Source data record from DB_BestPractice_1_8_PATIENTS (SEXCODE = 'F' ) after ETL, will have PERSON (gender_concept_id = 8532) |gender_concept_id = 8532|||
+  18|Source data record from DB_BestPractice_1_8_PATIENTS (SEXCODE = 'x' ) after ETL, will have PERSON (gender_concept_id = 0) |gender_concept_id = 0|||
+  19|Source data record from DB_BestPractice_1_8_PATIENTS (SEXCODE = '' ) after ETL, will have PERSON (gender_concept_id = NULL) |gender_concept_id = NULL|||
+  20|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (GENDER_CODE = '2' ) after ETL, will have PERSON (gender_concept_id = 8507) |gender_concept_id = 8507|||
+  21|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (GENDER_CODE = '4' ) after ETL, will have PERSON (gender_concept_id = 0) |gender_concept_id = 0|||
+  22|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 (GENDER_CODE = '' ) after ETL, will have PERSON (gender_concept_id = NULL) |gender_concept_id = NULL|||
+23|Source data record from DB_BestPractice_1_8_PATIENTS( city= 'Kolkata', postcode=9196 ) after ETL, will have PERSON( location_id = " location_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_location where city='kolkata' and postcode= '9196' ")|location_id = " location_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_location where city='kolkata' and postcode= '9196' "|||
+24|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 ( postcode=6869)<br /> after ETL, will have <br /> PERSON( location_id = " location_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_location where city='kolkata' and postcode= '9196' ")|location_id = " location_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_location where postcode= '6869' "|location_id = " location_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_location where postcode= '6869' "||
+25|Source data record from DB_BestPractice_1_8_PATIENTS ( grhanite_site = 'care_site_five') and DB_BestPractice_1_8_LOCATIONS( grhanite_site = 'care_site_five')<br /> after ETL, will have <br /> PERSON( care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")|care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")||
+26|Source data record from DB_BestPractice_1_8_PATIENTS ( grhanite_site = 'care_site_five', ) and DB_BestPractice_1_8_LOCATIONS( grhanite_site = 'care_site_five')<br /> after ETL, will have <br /> PERSON( care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")|care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")||
+27|Source data record from DB_Medical_Director_V3_10_5_ePBRN_PATIENT_V1 ( grhanite_site = 'care_site_six') <br /> after ETL, will have <br /> PERSON( care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")|care_site_id = " care_site_id from ePBRN_STAGING_TEST_NOV_2017.etl_input.stage_care_site where care_site_source_value = 'care_site_five' ")||
