@@ -5,6 +5,8 @@
 
 Welcome to the Common Data Model wiki! This wiki houses all of the documentation for the latest version as well as changes added with each release. You can find a pdf added to each [release](https://github.com/OHDSI/CommonDataModel/releases) with a historical version of the wiki as it was at the time of the release. You can navigate the pages using the table of contents below or the links to the right.
 
+We meet as a group the first Tuesday of every month to discuss additions and issues. The agenda and call-in information can be found [here](https://docs.google.com/document/d/144e_fc7dyuinfJfbYW5MsJeSijVSzsNE7GMY6KRX10g/edit?usp=sharing).
+
 # Table of Contents 
 
 **[Home](https://github.com/OHDSI/CommonDataModel/wiki)**
