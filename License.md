@@ -1,6 +1,6 @@
 © 2014  Observational Health Data Sciences and Informatics
 
-This work is based on work by the Observational Medical Outcomes Partnership (OMOP) and used under license from the FNIH at http://omop.fnih.org/publiclicense. 
+This work is based on work by the Observational Medical Outcomes Partnership (OMOP) and used under license from the FNIH. 
 
 All derivative work after the OMOP CDM v4 specification is dedicated to the public domain.  Observational Health Data Sciences and Informatics (OHDSI) has waived all copyright and related or neighboring rights to the extent allowed by law.
 
