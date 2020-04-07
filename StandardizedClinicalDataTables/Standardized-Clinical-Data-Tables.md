@@ -11,7 +11,7 @@
 [NOTE](https://github.com/OHDSI/CommonDataModel/wiki/NOTE)  
 [NOTE_NLP](https://github.com/OHDSI/CommonDataModel/wiki/NOTE_NLP)  
 [SURVEY_CONDUCT](https://github.com/OHDSI/CommonDataModel/wiki/SURVEY_CONDUCT)  
-[OBSERVATION](https://github.com/OHDSI/CommonDataModel/wiki/OBSERVATION) 
+[OBSERVATION](https://github.com/OHDSI/CommonDataModel/wiki/OBSERVATION)  
 [SPECIMEN](https://github.com/OHDSI/CommonDataModel/wiki/SPECIMEN)   
 [FACT_RELATIONSHIP](https://github.com/OHDSI/CommonDataModel/wiki/FACT_RELATIONSHIP)  
   
